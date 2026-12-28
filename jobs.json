@@ -1,5 +1,83 @@
 [
   {
+    "dedupeKey": "job:24c22202-8ea2-4707-ac4b-5169b6772c1a",
+    "companyId": "company_360220ea93a91c899b62cb937583292e",
+    "company": "Scale AI",
+    "companyDomain": "scale.com",
+    "role": "Strategic Projects Lead, Scientific Superintelligence",
+    "applyUrl": "https://www.landed.jobs/jobs/24c22202-8ea2-4707-ac4b-5169b6772c1a?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3A24c22202-8ea2-4707-ac4b-5169b6772c1a",
+    "location": "San Francisco, CA · New York City, NY",
+    "locations": [
+      "San Francisco, CA",
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "senior",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-12-27T03:50:17.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "YC S16",
+      "$29B valuation"
+    ],
+    "country": "US",
+    "pay": {
+      "min": 152000,
+      "max": 190000,
+      "currency": "USD"
+    },
+    "payUsd": {
+      "min": 152000,
+      "max": 190000
+    },
+    "median": 153000,
+    "medianBasis": "level",
+    "vsMedian": 12
+  },
+  {
+    "dedupeKey": "job:12b44035-8e6e-47d5-8222-13dc8848596b",
+    "companyId": "company_360220ea93a91c899b62cb937583292e",
+    "company": "Scale AI",
+    "companyDomain": "scale.com",
+    "role": "Strategic Projects Lead, Engineering / Design / Architecture Superintelligence",
+    "applyUrl": "https://www.landed.jobs/jobs/12b44035-8e6e-47d5-8222-13dc8848596b?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3A12b44035-8e6e-47d5-8222-13dc8848596b",
+    "location": "San Francisco, CA · New York City, NY",
+    "locations": [
+      "San Francisco, CA",
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "senior",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-12-27T03:48:05.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "YC S16",
+      "$29B valuation"
+    ],
+    "country": "US",
+    "pay": {
+      "min": 152000,
+      "max": 190000,
+      "currency": "USD"
+    },
+    "payUsd": {
+      "min": 152000,
+      "max": 190000
+    },
+    "median": 203000,
+    "medianBasis": "level",
+    "vsMedian": -16
+  },
+  {
     "dedupeKey": "job:307737be-6e48-4882-a40f-5b4c633f371c",
     "companyId": "company_8c529411bc82bdba1703ca5df2acec3c",
     "company": "Intuitive",
@@ -39,9 +117,9 @@
       "min": 128960,
       "max": 170560
     },
-    "median": 84000,
+    "median": 83000,
     "medianBasis": "level",
-    "vsMedian": 78
+    "vsMedian": 80
   },
   {
     "dedupeKey": "job:bcc22003-f23b-4131-b18d-74192abdc6e1",
@@ -118,9 +196,9 @@
       "min": 161000,
       "max": 221000
     },
-    "median": 154000,
+    "median": 153000,
     "medianBasis": "level",
-    "vsMedian": 24
+    "vsMedian": 25
   },
   {
     "dedupeKey": "job:2a0049b7-d084-4f1f-9831-cf0e866b7a5a",
@@ -518,9 +596,9 @@
       "min": 118000,
       "max": 145000
     },
-    "median": 102000,
+    "median": 103000,
     "medianBasis": "level",
-    "vsMedian": 29
+    "vsMedian": 28
   },
   {
     "dedupeKey": "job:5927591f-f881-4292-8491-55188a607fbb",
@@ -555,7 +633,7 @@
       "min": 190000,
       "max": 252000
     },
-    "median": 154000,
+    "median": 153000,
     "medianBasis": "level",
     "vsMedian": 44
   },
@@ -666,9 +744,9 @@
       "min": 145600,
       "max": 176800
     },
-    "median": 106000,
+    "median": 108000,
     "medianBasis": "level",
-    "vsMedian": 52
+    "vsMedian": 49
   },
   {
     "dedupeKey": "job:31e13759-bcb8-4334-8407-d2c9df96f0b7",
@@ -793,9 +871,9 @@
       "min": 137400,
       "max": 292000
     },
-    "median": 174000,
+    "median": 173000,
     "medianBasis": "level",
-    "vsMedian": 23
+    "vsMedian": 24
   },
   {
     "dedupeKey": "job:e8e6e546-7f9d-4cc6-b8a1-60cd83590e9c",
@@ -878,9 +956,9 @@
       "min": 128960,
       "max": 170560
     },
-    "median": 106000,
+    "median": 108000,
     "medianBasis": "level",
-    "vsMedian": 41
+    "vsMedian": 39
   },
   {
     "dedupeKey": "job:212b0871-52c2-4258-847f-7d1a9c67bf19",
@@ -961,46 +1039,6 @@
     "median": 169000,
     "medianBasis": "level",
     "vsMedian": 114
-  },
-  {
-    "dedupeKey": "job:0f074313-e39e-4994-9a20-ef2494ccbc8e",
-    "companyId": "company_d393b0257ebf2d6838dabbc0549e6f62",
-    "company": "Tencent",
-    "companyDomain": "tencent.com",
-    "role": "Researcher Intern",
-    "applyUrl": "https://www.landed.jobs/jobs/0f074313-e39e-4994-9a20-ef2494ccbc8e?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3A0f074313-e39e-4994-9a20-ef2494ccbc8e",
-    "location": "US",
-    "locations": [
-      "US"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "intern",
-    "skills": [
-      "LLM",
-      "NLP",
-      "Python"
-    ],
-    "posted": "2026-12-22T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$545B valuation"
-    ],
-    "country": "US",
-    "pay": {
-      "min": 80168,
-      "max": 124800,
-      "currency": "USD"
-    },
-    "payUsd": {
-      "min": 80168,
-      "max": 124800
-    },
-    "median": 106000,
-    "medianBasis": "level",
-    "vsMedian": -3
   },
   {
     "dedupeKey": "job:bd6bec2e-d69c-44b5-91a0-b4e278740a98",
@@ -1123,9 +1161,9 @@
       "min": 138000,
       "max": 168000
     },
-    "median": 84000,
+    "median": 83000,
     "medianBasis": "level",
-    "vsMedian": 82
+    "vsMedian": 84
   },
   {
     "dedupeKey": "job:83f46e42-6abd-4165-908c-5f5f00a277e8",
@@ -1231,9 +1269,9 @@
       "min": 91000,
       "max": 97000
     },
-    "median": 102000,
+    "median": 103000,
     "medianBasis": "level",
-    "vsMedian": -8
+    "vsMedian": -9
   },
   {
     "dedupeKey": "job:f46cbe02-fc29-4fc6-bfd9-3d98057da7ad",
@@ -1389,9 +1427,9 @@
       "min": 85000,
       "max": 165000
     },
-    "median": 102000,
+    "median": 103000,
     "medianBasis": "level",
-    "vsMedian": 23
+    "vsMedian": 21
   },
   {
     "dedupeKey": "job:78d9a472-b2ff-4453-bf27-f77959aafe6f",
@@ -1467,9 +1505,9 @@
       "min": 97760,
       "max": 116480
     },
-    "median": 84000,
+    "median": 83000,
     "medianBasis": "level",
-    "vsMedian": 28
+    "vsMedian": 29
   },
   {
     "dedupeKey": "job:7f4f22bb-e934-4693-aaa0-5250f9badcf3",
@@ -1629,9 +1667,9 @@
       "min": 110000,
       "max": 170000
     },
-    "median": 154000,
+    "median": 153000,
     "medianBasis": "level",
-    "vsMedian": -9
+    "vsMedian": -8
   },
   {
     "dedupeKey": "job:01c7d54d-b001-4282-9969-f42def5c3d2e",
@@ -1799,6 +1837,87 @@
     "vsMedian": 70
   },
   {
+    "dedupeKey": "job:0cc8d525-005c-4ac5-8a22-63c88f2707b3",
+    "companyId": "company_496a9a7de0a1eb537f6db5d919ea81a0",
+    "company": "Intel",
+    "companyDomain": "intel.com",
+    "role": "AI Frameworks Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/0cc8d525-005c-4ac5-8a22-63c88f2707b3?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3A0cc8d525-005c-4ac5-8a22-63c88f2707b3",
+    "location": "Folsom, CA · Hillsboro, OR",
+    "locations": [
+      "Folsom, CA",
+      "Hillsboro, OR"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "",
+    "skills": [],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$455B valuation"
+    ],
+    "country": "US",
+    "pay": {
+      "min": 133410,
+      "max": 240710,
+      "currency": "USD"
+    },
+    "payUsd": {
+      "min": 133410,
+      "max": 240710
+    },
+    "median": 205000,
+    "medianBasis": "role",
+    "vsMedian": -9
+  },
+  {
+    "dedupeKey": "job:2b02dea7-7783-4a73-8e20-c0f331238174",
+    "companyId": "company_7cce6156243b1cbd4d14bc2f2a0c8d49",
+    "company": "Palo Alto Networks",
+    "companyDomain": "paloaltonetworks.com",
+    "role": "Principal Machine Learning Engineer (Advanced Threat Prevention)",
+    "applyUrl": "https://www.landed.jobs/jobs/2b02dea7-7783-4a73-8e20-c0f331238174?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3A2b02dea7-7783-4a73-8e20-c0f331238174",
+    "location": "Santa Clara, CA",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "principal",
+    "skills": [
+      "PyTorch",
+      "TensorFlow",
+      "distributed training",
+      "node",
+      "AWS",
+      "model deployment",
+      "LLM"
+    ],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$270B valuation"
+    ],
+    "country": "US",
+    "pay": {
+      "min": 163200,
+      "max": 264000,
+      "currency": "USD"
+    },
+    "payUsd": {
+      "min": 163200,
+      "max": 264000
+    },
+    "median": 238000,
+    "medianBasis": "level",
+    "vsMedian": -10
+  },
+  {
     "dedupeKey": "job:78cfa93d-abfe-4908-b4ca-369a2831f43a",
     "companyId": "company_f7681a4176c5efc97ba5c6e90eacf91d",
     "company": "Micron",
@@ -1921,9 +2040,9 @@
       "min": 137600,
       "max": 206400
     },
-    "median": 102000,
+    "median": 103000,
     "medianBasis": "level",
-    "vsMedian": 69
+    "vsMedian": 67
   },
   {
     "dedupeKey": "job:4216feb2-e157-4ec7-9a2e-f0957f9966bb",
@@ -1957,7 +2076,7 @@
       "min": 105000,
       "max": 132000
     },
-    "median": 154000,
+    "median": 153000,
     "medianBasis": "level",
     "vsMedian": -23
   },
@@ -2152,9 +2271,9 @@
       "min": 158000,
       "max": 175000
     },
-    "median": 154000,
+    "median": 153000,
     "medianBasis": "level",
-    "vsMedian": 8
+    "vsMedian": 9
   },
   {
     "dedupeKey": "job:083ebdaa-4b22-409b-b600-cde806dc7a5d",
@@ -2269,9 +2388,9 @@
       "min": 85000,
       "max": 125000
     },
-    "median": 102000,
+    "median": 103000,
     "medianBasis": "level",
-    "vsMedian": 3
+    "vsMedian": 2
   },
   {
     "dedupeKey": "job:bffdd1fe-0bbe-4ebb-8965-66d200eb16f9",
@@ -2387,7 +2506,7 @@
       "min": 130000,
       "max": 220000
     },
-    "median": 174000,
+    "median": 173000,
     "medianBasis": "level",
     "vsMedian": 1
   },
@@ -2507,7 +2626,7 @@
       "min": 108000,
       "max": 144000
     },
-    "median": 154000,
+    "median": 153000,
     "medianBasis": "level",
     "vsMedian": -18
   },
@@ -2589,53 +2708,9 @@
       "min": 104000,
       "max": 114400
     },
-    "median": 84000,
+    "median": 83000,
     "medianBasis": "level",
-    "vsMedian": 30
-  },
-  {
-    "dedupeKey": "job:2b02dea7-7783-4a73-8e20-c0f331238174",
-    "companyId": "company_7cce6156243b1cbd4d14bc2f2a0c8d49",
-    "company": "Palo Alto Networks",
-    "companyDomain": "paloaltonetworks.com",
-    "role": "Principal Machine Learning Engineer (Advanced Threat Prevention)",
-    "applyUrl": "https://www.landed.jobs/jobs/2b02dea7-7783-4a73-8e20-c0f331238174?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3A2b02dea7-7783-4a73-8e20-c0f331238174",
-    "location": "Santa Clara, CA",
-    "locations": [
-      "Santa Clara, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "principal",
-    "skills": [
-      "PyTorch",
-      "TensorFlow",
-      "distributed training",
-      "node",
-      "AWS",
-      "model deployment",
-      "LLM"
-    ],
-    "posted": "2026-12-16T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$270B valuation"
-    ],
-    "country": "US",
-    "pay": {
-      "min": 163200,
-      "max": 264000,
-      "currency": "USD"
-    },
-    "payUsd": {
-      "min": 163200,
-      "max": 264000
-    },
-    "median": 238000,
-    "medianBasis": "level",
-    "vsMedian": -10
+    "vsMedian": 32
   },
   {
     "dedupeKey": "job:90ffaef8-883d-406d-91b0-628209c704b5",
@@ -2719,9 +2794,9 @@
       "min": 68806.4,
       "max": 93600
     },
-    "median": 106000,
+    "median": 108000,
     "medianBasis": "level",
-    "vsMedian": -23
+    "vsMedian": -25
   },
   {
     "dedupeKey": "job:9471a6bc-d326-4a3a-9b72-eb812a420ae2",
@@ -2757,9 +2832,9 @@
       "min": 68806.4,
       "max": 93600
     },
-    "median": 84000,
+    "median": 83000,
     "medianBasis": "level",
-    "vsMedian": -3
+    "vsMedian": -2
   },
   {
     "dedupeKey": "job:e3eb291f-4a3f-4c28-90d4-7c6be77bb746",
@@ -2999,9 +3074,9 @@
       "min": 185800,
       "max": 260100
     },
-    "median": 174000,
+    "median": 173000,
     "medianBasis": "level",
-    "vsMedian": 28
+    "vsMedian": 29
   },
   {
     "dedupeKey": "job:69881c1e-b5e8-4735-a4b3-e87021120f68",
@@ -3122,9 +3197,9 @@
       "min": 140800,
       "max": 211200
     },
-    "median": 154000,
+    "median": 153000,
     "medianBasis": "level",
-    "vsMedian": 14
+    "vsMedian": 15
   },
   {
     "dedupeKey": "job:74109ab0-e989-40d3-93e6-a61b62fd850a",
@@ -3406,9 +3481,9 @@
       "min": 150000,
       "max": 320000
     },
-    "median": 174000,
+    "median": 173000,
     "medianBasis": "level",
-    "vsMedian": 35
+    "vsMedian": 36
   },
   {
     "dedupeKey": "job:a12e26c7-6394-432a-bbb3-c5cce9d4af72",
@@ -3531,9 +3606,9 @@
       "min": 152797,
       "max": 195100
     },
-    "median": 174000,
+    "median": 173000,
     "medianBasis": "level",
-    "vsMedian": 0
+    "vsMedian": 1
   },
   {
     "dedupeKey": "job:e1496469-68bf-4dac-9e6b-d85814049f4e",
@@ -3567,9 +3642,9 @@
       "min": 205000,
       "max": 250000
     },
-    "median": 183000,
+    "median": 182000,
     "medianBasis": "level",
-    "vsMedian": 24
+    "vsMedian": 25
   },
   {
     "dedupeKey": "job:be1e608b-5cfb-4bbd-974d-58b4e56f7afc",
@@ -3614,9 +3689,9 @@
       "min": 169600,
       "max": 254400
     },
-    "median": 154000,
+    "median": 153000,
     "medianBasis": "level",
-    "vsMedian": 38
+    "vsMedian": 39
   },
   {
     "dedupeKey": "job:b3abd1c7-5b36-4439-8534-36155e067dd0",
@@ -3650,9 +3725,9 @@
       "min": 160000,
       "max": 220000
     },
-    "median": 154000,
+    "median": 153000,
     "medianBasis": "level",
-    "vsMedian": 23
+    "vsMedian": 24
   },
   {
     "dedupeKey": "job:30d9ace7-fb64-4e4b-9186-0521994643e8",
@@ -3809,7 +3884,7 @@
       "min": 186700,
       "max": 280100
     },
-    "median": 183000,
+    "median": 182000,
     "medianBasis": "level",
     "vsMedian": 28
   },
@@ -4012,7 +4087,7 @@
       "min": 110000,
       "max": 130000
     },
-    "median": 174000,
+    "median": 173000,
     "medianBasis": "level",
     "vsMedian": -31
   },
@@ -4217,9 +4292,9 @@
       "min": 190400,
       "max": 308000
     },
-    "median": 183000,
+    "median": 182000,
     "medianBasis": "level",
-    "vsMedian": 36
+    "vsMedian": 37
   },
   {
     "dedupeKey": "job:9c8d516d-7d62-4c25-abe5-82e433dfcadd",
@@ -4298,9 +4373,9 @@
       "min": 131000,
       "max": 190000
     },
-    "median": 154000,
+    "median": 153000,
     "medianBasis": "level",
-    "vsMedian": 4
+    "vsMedian": 5
   },
   {
     "dedupeKey": "job:63e42c80-3d56-43ab-a129-49f6e047a2a7",
@@ -4335,9 +4410,9 @@
       "min": 170000,
       "max": 335000
     },
-    "median": 183000,
+    "median": 182000,
     "medianBasis": "level",
-    "vsMedian": 38
+    "vsMedian": 39
   },
   {
     "dedupeKey": "job:85d0e6ed-9405-4c72-b8b9-daf9e470d3e4",
@@ -4372,7 +4447,7 @@
       "min": 220000,
       "max": 375000
     },
-    "median": 183000,
+    "median": 182000,
     "medianBasis": "level",
     "vsMedian": 63
   },
@@ -4450,9 +4525,9 @@
       "min": 210000,
       "max": 250000
     },
-    "median": 154000,
+    "median": 153000,
     "medianBasis": "level",
-    "vsMedian": 49
+    "vsMedian": 50
   },
   {
     "dedupeKey": "job:ace4e0d4-df62-4c27-8f3e-84846246d0e2",
@@ -4489,7 +4564,7 @@
       "min": 250000,
       "max": 290000
     },
-    "median": 183000,
+    "median": 182000,
     "medianBasis": "level",
     "vsMedian": 48
   },
@@ -4730,9 +4805,9 @@
       "min": 149750,
       "max": 275580
     },
-    "median": 102000,
+    "median": 103000,
     "medianBasis": "level",
-    "vsMedian": 108
+    "vsMedian": 106
   },
   {
     "dedupeKey": "job:c296b8a0-cfe1-4d61-8c0a-4aa4184f77b6",
@@ -4768,47 +4843,9 @@
       "min": 111030,
       "max": 211200
     },
-    "median": 102000,
+    "median": 103000,
     "medianBasis": "level",
-    "vsMedian": 58
-  },
-  {
-    "dedupeKey": "job:f5c1c1e9-7dff-404f-9b2d-f0ca5c205b30",
-    "companyId": "company_496a9a7de0a1eb537f6db5d919ea81a0",
-    "company": "Intel",
-    "companyDomain": "intel.com",
-    "role": "LTD RET Software/Research Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/f5c1c1e9-7dff-404f-9b2d-f0ca5c205b30?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3Af5c1c1e9-7dff-404f-9b2d-f0ca5c205b30",
-    "location": "Hillsboro, OR",
-    "locations": [
-      "Hillsboro, OR"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "research_science",
-    "level": "",
-    "skills": [
-      "Python"
-    ],
-    "posted": "2026-12-09T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$455B valuation"
-    ],
-    "country": "US",
-    "pay": {
-      "min": 128880,
-      "max": 245160,
-      "currency": "USD"
-    },
-    "payUsd": {
-      "min": 128880,
-      "max": 245160
-    },
-    "median": 148000,
-    "medianBasis": "role",
-    "vsMedian": 26
+    "vsMedian": 56
   },
   {
     "dedupeKey": "job:9f51a1d9-b977-4926-95c6-ec8e94be1ff6",
@@ -4891,9 +4928,9 @@
       "min": 207454,
       "max": 394800
     },
-    "median": 154000,
+    "median": 153000,
     "medianBasis": "level",
-    "vsMedian": 96
+    "vsMedian": 97
   },
   {
     "dedupeKey": "job:c7a0082b-3413-4d08-8607-d1d4bdc85e00",
@@ -4934,6 +4971,177 @@
     "median": 203000,
     "medianBasis": "level",
     "vsMedian": -41
+  },
+  {
+    "dedupeKey": "job:723ccde2-1fa2-4057-8616-4cd4831b7b6a",
+    "companyId": "company_2abdff4b68862edf6bd461c14b4528f9",
+    "company": "Decagon",
+    "companyDomain": "decagon.ai",
+    "role": "Research Engineer, Speech Models",
+    "applyUrl": "https://www.landed.jobs/jobs/723ccde2-1fa2-4057-8616-4cd4831b7b6a?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3A723ccde2-1fa2-4057-8616-4cd4831b7b6a",
+    "location": "San Francisco, CA · New York City, NY",
+    "locations": [
+      "San Francisco, CA",
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "mid",
+    "skills": [
+      "speech recognition",
+      "voice activity detection",
+      "endpointing",
+      "speech generation",
+      "autoregressive",
+      "diffusion",
+      "flow-matching",
+      "codec-based speech models",
+      "streaming agent systems",
+      "low-latency inference",
+      "production model serving",
+      "evaluation on real-world audio"
+    ],
+    "posted": "2026-12-07T21:51:06.138Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$4.5B valuation"
+    ],
+    "country": "US",
+    "pay": {
+      "min": 200000,
+      "max": 400000,
+      "currency": "USD"
+    },
+    "payUsd": {
+      "min": 200000,
+      "max": 400000
+    },
+    "median": 173000,
+    "medianBasis": "level",
+    "vsMedian": 73
+  },
+  {
+    "dedupeKey": "job:14a73b0e-22e7-4903-af29-acd1a7dced24",
+    "companyId": "company_072e208e2a7814b7c8ba076bf839c570",
+    "company": "Helion",
+    "companyDomain": "helionenergy.com",
+    "role": "Director of Computational Physics",
+    "applyUrl": "https://www.landed.jobs/jobs/14a73b0e-22e7-4903-af29-acd1a7dced24?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3A14a73b0e-22e7-4903-af29-acd1a7dced24",
+    "location": "Everett, WA",
+    "locations": [
+      "Everett, WA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "director",
+    "skills": [],
+    "posted": "2026-12-07T21:36:16.284Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp ClimateTech 50",
+      "$15.5B valuation"
+    ],
+    "country": "US",
+    "pay": {
+      "min": 295000,
+      "max": 325000,
+      "currency": "USD"
+    },
+    "payUsd": {
+      "min": 295000,
+      "max": 325000
+    },
+    "median": 233000,
+    "medianBasis": "level",
+    "vsMedian": 33
+  },
+  {
+    "dedupeKey": "job:90595a22-6773-47d4-8e84-c01302bccb83",
+    "companyId": "company_c1688e9b4c7a1dc950e389de2a104ccd",
+    "company": "Roblox",
+    "companyDomain": "roblox.com",
+    "role": "Senior/Principal AI Platform Engineer, Foundation AI",
+    "applyUrl": "https://www.landed.jobs/jobs/90595a22-6773-47d4-8e84-c01302bccb83?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3A90595a22-6773-47d4-8e84-c01302bccb83",
+    "location": "San Mateo, CA",
+    "locations": [
+      "San Mateo, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "principal",
+    "skills": [
+      "distributed systems",
+      "vector search",
+      "model serving"
+    ],
+    "posted": "2026-12-07T21:10:01.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Digital Media 50",
+      "$25.5B valuation"
+    ],
+    "country": "US",
+    "pay": {
+      "min": 301160,
+      "max": 351940,
+      "currency": "USD"
+    },
+    "payUsd": {
+      "min": 301160,
+      "max": 351940
+    },
+    "median": 238000,
+    "medianBasis": "level",
+    "vsMedian": 37
+  },
+  {
+    "dedupeKey": "job:de323411-489a-4270-820d-705ad660a36b",
+    "companyId": "company_75bfd51f25521a9f6db5e5e8b6b0fc4b",
+    "company": "BAE Systems",
+    "companyDomain": "baesystems.com",
+    "role": "FAST Labs Mission Assessments - Senior Systems Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/de323411-489a-4270-820d-705ad660a36b?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3Ade323411-489a-4270-820d-705ad660a36b",
+    "location": "Merrimack, NH",
+    "locations": [
+      "Merrimack, NH"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "senior",
+    "skills": [
+      "MATLAB",
+      "Python",
+      "VBA",
+      "C/C++",
+      "AFSIM",
+      "STK",
+      "TMAP",
+      "ESAMS",
+      "EWIR"
+    ],
+    "posted": "2026-12-26T18:08:47.568Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ],
+    "country": "US",
+    "pay": {
+      "min": 97008,
+      "max": 164914,
+      "currency": "USD"
+    },
+    "payUsd": {
+      "min": 97008,
+      "max": 164914
+    },
+    "median": 153000,
+    "medianBasis": "level",
+    "vsMedian": -14
   },
   {
     "dedupeKey": "job:d9a60153-c57b-458e-8424-fbb85c2fdea2",
@@ -5015,6 +5223,50 @@
     "vsMedian": -28
   },
   {
+    "dedupeKey": "job:2b95d91d-c9bb-4058-b7f7-a68d4ca19c0f",
+    "companyId": "company_ba68694ed4a78245f0c1e872d5b44516",
+    "company": "Broadridge",
+    "companyDomain": "broadridge.com",
+    "role": "Professional Software Engineer - AI",
+    "applyUrl": "https://www.landed.jobs/jobs/2b95d91d-c9bb-4058-b7f7-a68d4ca19c0f?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3A2b95d91d-c9bb-4058-b7f7-a68d4ca19c0f",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "senior",
+    "skills": [
+      "LLMs",
+      "RAG",
+      "agentic systems",
+      "vector search",
+      "Kafka",
+      "AWS",
+      "CI/CD"
+    ],
+    "posted": "2026-12-24T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$17.8B valuation",
+      "Public"
+    ],
+    "country": "US",
+    "pay": {
+      "min": 140000,
+      "max": 170000,
+      "currency": "USD"
+    },
+    "payUsd": {
+      "min": 140000,
+      "max": 170000
+    },
+    "median": 203000,
+    "medianBasis": "level",
+    "vsMedian": -24
+  },
+  {
     "dedupeKey": "job:2eb45aba-9439-474c-8f5e-b47c38d41ce4",
     "companyId": "company_afeaace04b48c29218ee873b4fecc677",
     "company": "Booz Allen Hamilton",
@@ -5049,9 +5301,9 @@
       "min": 77600,
       "max": 176000
     },
-    "median": 102000,
+    "median": 103000,
     "medianBasis": "level",
-    "vsMedian": 24
+    "vsMedian": 23
   },
   {
     "dedupeKey": "job:3dd736a9-a8a1-400b-b7cb-6791da911e90",
@@ -5194,9 +5446,9 @@
       "min": 96500,
       "max": 183500
     },
-    "median": 154000,
+    "median": 153000,
     "medianBasis": "level",
-    "vsMedian": -9
+    "vsMedian": -8
   },
   {
     "dedupeKey": "job:d4ce5e36-ed50-4297-8600-c38c9ddfb488",
@@ -5270,7 +5522,7 @@
       "min": 83711,
       "max": 109870
     },
-    "median": 154000,
+    "median": 153000,
     "medianBasis": "level",
     "vsMedian": -37
   },
@@ -5306,9 +5558,9 @@
       "min": 146410,
       "max": 192164
     },
-    "median": 154000,
+    "median": 153000,
     "medianBasis": "level",
-    "vsMedian": 10
+    "vsMedian": 11
   },
   {
     "dedupeKey": "job:2a1c95a9-b318-4690-8971-b6154e643070",
@@ -5341,9 +5593,9 @@
       "min": 58656,
       "max": 110500
     },
-    "median": 102000,
+    "median": 103000,
     "medianBasis": "level",
-    "vsMedian": -17
+    "vsMedian": -18
   },
   {
     "dedupeKey": "job:186482c4-c379-419a-a028-b9b4c700ffc7",
@@ -5376,9 +5628,9 @@
       "min": 84500,
       "max": 162000
     },
-    "median": 102000,
+    "median": 103000,
     "medianBasis": "level",
-    "vsMedian": 21
+    "vsMedian": 20
   },
   {
     "dedupeKey": "job:2ed6e0a2-fa4c-4920-9d98-22b6119c77fa",
@@ -5483,9 +5735,9 @@
       "min": 72800,
       "max": 87360
     },
-    "median": 102000,
+    "median": 103000,
     "medianBasis": "level",
-    "vsMedian": -21
+    "vsMedian": -22
   },
   {
     "dedupeKey": "job:19607b72-fabe-4162-b2de-9b1f6d0a7ddb",
@@ -5609,7 +5861,7 @@
       "min": 77600,
       "max": 176000
     },
-    "median": 174000,
+    "median": 173000,
     "medianBasis": "level",
     "vsMedian": -27
   },
@@ -5645,7 +5897,7 @@
       "min": 107000,
       "max": 157000
     },
-    "median": 154000,
+    "median": 153000,
     "medianBasis": "level",
     "vsMedian": -14
   },
@@ -5739,7 +5991,7 @@
       "min": 115200,
       "max": 172800
     },
-    "median": 154000,
+    "median": 153000,
     "medianBasis": "level",
     "vsMedian": -6
   },
@@ -5779,9 +6031,9 @@
       "min": 79040,
       "max": 106080
     },
-    "median": 106000,
+    "median": 108000,
     "medianBasis": "level",
-    "vsMedian": -13
+    "vsMedian": -14
   },
   {
     "dedupeKey": "job:0641caaa-08a8-45f9-9f0f-63d5711261cf",
@@ -5862,9 +6114,9 @@
       "min": 160000,
       "max": 200000
     },
-    "median": 154000,
+    "median": 153000,
     "medianBasis": "level",
-    "vsMedian": 17
+    "vsMedian": 18
   },
   {
     "dedupeKey": "job:955490d5-8e64-439c-9776-38766f2e2fe9",
@@ -5969,7 +6221,7 @@
       "min": 90000,
       "max": 110000
     },
-    "median": 154000,
+    "median": 153000,
     "medianBasis": "level",
     "vsMedian": -35
   },
@@ -6004,7 +6256,7 @@
       "min": 90000,
       "max": 110000
     },
-    "median": 154000,
+    "median": 153000,
     "medianBasis": "level",
     "vsMedian": -35
   },
@@ -6120,9 +6372,9 @@
       "min": 150000,
       "max": 183000
     },
-    "median": 154000,
+    "median": 153000,
     "medianBasis": "level",
-    "vsMedian": 8
+    "vsMedian": 9
   },
   {
     "dedupeKey": "job:2c678b59-0f1f-4fa3-b661-440a910aa623",
@@ -6226,9 +6478,9 @@
       "min": 85840,
       "max": 134125
     },
-    "median": 102000,
+    "median": 103000,
     "medianBasis": "level",
-    "vsMedian": 8
+    "vsMedian": 7
   },
   {
     "dedupeKey": "job:a4bcb8a1-b8f8-455d-88f5-2e60a9a4d9c8",
@@ -6345,9 +6597,9 @@
       "min": 74880,
       "max": 124800
     },
-    "median": 84000,
+    "median": 83000,
     "medianBasis": "level",
-    "vsMedian": 19
+    "vsMedian": 20
   },
   {
     "dedupeKey": "job:d3df54e8-d539-4a01-9af9-37ff5be9b33f",
@@ -6390,6 +6642,50 @@
     "median": 203000,
     "medianBasis": "level",
     "vsMedian": -25
+  },
+  {
+    "dedupeKey": "job:d772f942-e7bf-47e6-912a-c7f4dc9974f2",
+    "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
+    "company": "Cisco",
+    "companyDomain": "cisco.com",
+    "role": "Machine Learning Engineering Technical Leader",
+    "applyUrl": "https://www.landed.jobs/jobs/d772f942-e7bf-47e6-912a-c7f4dc9974f2?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3Ad772f942-e7bf-47e6-912a-c7f4dc9974f2",
+    "location": "San Jose, CA",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "LLMs",
+      "LangChain/LangGraph",
+      "AutoGen",
+      "open-source codebases",
+      "MCP",
+      "A2A",
+      "AGENTS.md"
+    ],
+    "posted": "2026-12-22T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ],
+    "country": "US",
+    "pay": {
+      "min": 234400,
+      "max": 383500,
+      "currency": "USD"
+    },
+    "payUsd": {
+      "min": 234400,
+      "max": 383500
+    },
+    "median": 203000,
+    "medianBasis": "level",
+    "vsMedian": 52
   },
   {
     "dedupeKey": "job:6b91e201-c97b-4c20-9f2d-32d557727ca7",
@@ -6467,7 +6763,7 @@
       "min": 176748,
       "max": 229772
     },
-    "median": 174000,
+    "median": 173000,
     "medianBasis": "level",
     "vsMedian": 17
   },
@@ -6544,9 +6840,9 @@
       "min": 107359,
       "max": 182510
     },
-    "median": 183000,
+    "median": 182000,
     "medianBasis": "level",
-    "vsMedian": -21
+    "vsMedian": -20
   },
   {
     "dedupeKey": "job:1abe1b5a-f322-47e2-915d-2451c1fea325",
@@ -6660,9 +6956,9 @@
       "min": 112500,
       "max": 128250
     },
-    "median": 154000,
+    "median": 153000,
     "medianBasis": "level",
-    "vsMedian": -22
+    "vsMedian": -21
   },
   {
     "dedupeKey": "job:5cd0bf8a-89eb-48a2-a583-333fcec4851e",
@@ -6696,9 +6992,9 @@
       "min": 103200,
       "max": 161250
     },
-    "median": 102000,
+    "median": 103000,
     "medianBasis": "level",
-    "vsMedian": 30
+    "vsMedian": 28
   },
   {
     "dedupeKey": "job:8138a3c4-0272-41bf-bc89-015b23a6a325",
@@ -6744,9 +7040,9 @@
       "min": 119985,
       "max": 156100
     },
-    "median": 174000,
+    "median": 173000,
     "medianBasis": "level",
-    "vsMedian": -21
+    "vsMedian": -20
   },
   {
     "dedupeKey": "job:ba1326c6-99e4-481e-8798-458a172862d5",
@@ -6779,9 +7075,9 @@
       "min": 73507.2,
       "max": 85696
     },
-    "median": 84000,
+    "median": 83000,
     "medianBasis": "level",
-    "vsMedian": -5
+    "vsMedian": -4
   },
   {
     "dedupeKey": "job:e5faa241-05c9-4fc4-8913-500e4ce71735",
@@ -6817,7 +7113,7 @@
       "min": 105600,
       "max": 158400
     },
-    "median": 154000,
+    "median": 153000,
     "medianBasis": "level",
     "vsMedian": -14
   },
@@ -6854,7 +7150,7 @@
       "min": 143000,
       "max": 247000
     },
-    "median": 183000,
+    "median": 182000,
     "medianBasis": "level",
     "vsMedian": 7
   },
@@ -6927,9 +7223,9 @@
       "min": 109200,
       "max": 174600
     },
-    "median": 154000,
+    "median": 153000,
     "medianBasis": "level",
-    "vsMedian": -8
+    "vsMedian": -7
   },
   {
     "dedupeKey": "job:7f1368b6-f7de-4539-af89-f6997f322612",
@@ -6967,7 +7263,7 @@
       "min": 121600,
       "max": 194500
     },
-    "median": 154000,
+    "median": 153000,
     "medianBasis": "level",
     "vsMedian": 3
   },
@@ -7126,9 +7422,9 @@
       "min": 100000,
       "max": 120000
     },
-    "median": 154000,
+    "median": 153000,
     "medianBasis": "level",
-    "vsMedian": -29
+    "vsMedian": -28
   },
   {
     "dedupeKey": "job:c5945591-68e2-4602-8bfb-290f70a2449d",
@@ -7200,9 +7496,9 @@
       "min": 153377,
       "max": 260743
     },
-    "median": 183000,
+    "median": 182000,
     "medianBasis": "level",
-    "vsMedian": 13
+    "vsMedian": 14
   },
   {
     "dedupeKey": "job:24193a97-7777-4b5c-ba6a-b8e390b97178",
@@ -7239,9 +7535,9 @@
       "min": 86080,
       "max": 129120
     },
-    "median": 102000,
+    "median": 103000,
     "medianBasis": "level",
-    "vsMedian": 5
+    "vsMedian": 4
   },
   {
     "dedupeKey": "job:74a75b1d-c51c-49a7-96cc-4b9654ee4e14",
@@ -7315,9 +7611,9 @@
       "min": 83200,
       "max": 124800
     },
-    "median": 106000,
+    "median": 108000,
     "medianBasis": "level",
-    "vsMedian": -2
+    "vsMedian": -4
   },
   {
     "dedupeKey": "job:a68cd689-fac1-4189-a08d-581d7e136a2d",
@@ -7476,9 +7772,9 @@
       "min": 130700,
       "max": 163400
     },
-    "median": 154000,
+    "median": 153000,
     "medianBasis": "level",
-    "vsMedian": -5
+    "vsMedian": -4
   },
   {
     "dedupeKey": "job:4d300b5e-f539-4308-8afe-0426a42c6db3",
@@ -7512,7 +7808,7 @@
       "min": 118800,
       "max": 148500
     },
-    "median": 154000,
+    "median": 153000,
     "medianBasis": "level",
     "vsMedian": -13
   },
@@ -7552,9 +7848,9 @@
       "min": 250000,
       "max": 325000
     },
-    "median": 102000,
+    "median": 103000,
     "medianBasis": "level",
-    "vsMedian": 182
+    "vsMedian": 179
   },
   {
     "dedupeKey": "job:d8cf5dc1-43c0-431f-b1fa-57ad184c83bd",
@@ -7629,9 +7925,9 @@
       "min": 134630,
       "max": 179447
     },
-    "median": 154000,
+    "median": 153000,
     "medianBasis": "level",
-    "vsMedian": 2
+    "vsMedian": 3
   },
   {
     "dedupeKey": "job:4464cef0-b464-4368-8ead-6f0e00135c00",
@@ -7664,9 +7960,9 @@
       "min": 73507.2,
       "max": 85696
     },
-    "median": 84000,
+    "median": 83000,
     "medianBasis": "level",
-    "vsMedian": -5
+    "vsMedian": -4
   },
   {
     "dedupeKey": "job:8e415b2d-8792-4efd-9ce9-ca16870a7212",
@@ -7976,9 +8272,9 @@
       "min": 87360,
       "max": 131040
     },
-    "median": 84000,
+    "median": 83000,
     "medianBasis": "level",
-    "vsMedian": 30
+    "vsMedian": 32
   },
   {
     "dedupeKey": "job:1e0ea892-7603-4d0e-be62-3a118c7d9b4e",
@@ -8017,9 +8313,9 @@
       "min": 142606.71,
       "max": 209156.8
     },
-    "median": 132000,
+    "median": 131000,
     "medianBasis": "level",
-    "vsMedian": 33
+    "vsMedian": 34
   },
   {
     "dedupeKey": "job:32131600-700c-4d55-ae48-1d1ad7b9eabd",
@@ -8173,45 +8469,6 @@
     "vsMedian": 29
   },
   {
-    "dedupeKey": "job:8800d8d6-83f1-4218-a026-9620bb1e242b",
-    "companyId": "company_75bfd51f25521a9f6db5e5e8b6b0fc4b",
-    "company": "BAE Systems",
-    "companyDomain": "baesystems.com",
-    "role": "Systems Engineer Senior Principal II – Mission Performance",
-    "applyUrl": "https://www.landed.jobs/jobs/8800d8d6-83f1-4218-a026-9620bb1e242b?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3A8800d8d6-83f1-4218-a026-9620bb1e242b",
-    "location": "Fairborn, OH",
-    "locations": [
-      "Fairborn, OH"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "principal",
-    "skills": [
-      "go",
-      "Python",
-      "TS"
-    ],
-    "posted": "2026-12-15T22:03:51.526Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ],
-    "country": "US",
-    "pay": {
-      "min": 136000,
-      "max": 231200,
-      "currency": "USD"
-    },
-    "payUsd": {
-      "min": 136000,
-      "max": 231200
-    },
-    "median": 183000,
-    "medianBasis": "level",
-    "vsMedian": 0
-  },
-  {
     "dedupeKey": "job:d3ac409d-8563-49a9-b9c0-974dc65bc694",
     "companyId": "company_3814923abf9c0e042b5f78a5c9fd7534",
     "company": "Dyna Robotics",
@@ -8250,45 +8507,6 @@
     "median": 203000,
     "medianBasis": "level",
     "vsMedian": 16
-  },
-  {
-    "dedupeKey": "job:c87bc4d8-2db5-41c0-a618-c2ff798b26be",
-    "companyId": "company_e220ecbe25007b5a5ef4476b51fc43cd",
-    "company": "Pinterest",
-    "companyDomain": "pinterest.com",
-    "role": "Staff Machine Learning Engineer, Content Understanding",
-    "applyUrl": "https://www.landed.jobs/jobs/c87bc4d8-2db5-41c0-a618-c2ff798b26be?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3Ac87bc4d8-2db5-41c0-a618-c2ff798b26be",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "ai_machine_learning",
-    "level": "staff",
-    "skills": [
-      "LLMs",
-      "distributed training"
-    ],
-    "posted": "2026-12-15T19:05:09.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$13.4B valuation",
-      "Public"
-    ],
-    "country": "US",
-    "pay": {
-      "min": 189308,
-      "max": 389753,
-      "currency": "USD"
-    },
-    "payUsd": {
-      "min": 189308,
-      "max": 389753
-    },
-    "median": 245000,
-    "medianBasis": "level",
-    "vsMedian": 18
   },
   {
     "dedupeKey": "job:bd2c5fb1-210e-4042-b7c0-036c288619fe",
@@ -8357,9 +8575,9 @@
       "min": 110000,
       "max": 155000
     },
-    "median": 154000,
+    "median": 153000,
     "medianBasis": "level",
-    "vsMedian": -14
+    "vsMedian": -13
   },
   {
     "dedupeKey": "job:5b395bab-3378-454a-94b7-449c500b3521",
@@ -8430,7 +8648,7 @@
       "min": 113407,
       "max": 141459
     },
-    "median": 183000,
+    "median": 182000,
     "medianBasis": "level",
     "vsMedian": -30
   },
@@ -8505,7 +8723,7 @@
       "min": 152838,
       "max": 152838
     },
-    "median": 174000,
+    "median": 173000,
     "medianBasis": "level",
     "vsMedian": -12
   },
@@ -8577,9 +8795,9 @@
       "min": 41600,
       "max": 62400
     },
-    "median": 84000,
+    "median": 83000,
     "medianBasis": "level",
-    "vsMedian": -38
+    "vsMedian": -37
   },
   {
     "dedupeKey": "job:556dac9e-7407-4712-aca9-a2f56a382f7d",
@@ -8860,9 +9078,9 @@
       "min": 73507.2,
       "max": 85696
     },
-    "median": 84000,
+    "median": 83000,
     "medianBasis": "level",
-    "vsMedian": -5
+    "vsMedian": -4
   },
   {
     "dedupeKey": "job:e06d88eb-594c-4753-ba72-e26bbdce3a2f",
@@ -8972,9 +9190,9 @@
       "min": 60000,
       "max": 150000
     },
-    "median": 106000,
+    "median": 108000,
     "medianBasis": "level",
-    "vsMedian": -1
+    "vsMedian": -3
   },
   {
     "dedupeKey": "job:a67871bc-c3fe-4456-8883-b6472589376c",
@@ -9012,9 +9230,9 @@
       "min": 173645,
       "max": 195404
     },
-    "median": 154000,
+    "median": 153000,
     "medianBasis": "level",
-    "vsMedian": 20
+    "vsMedian": 21
   },
   {
     "dedupeKey": "job:607f51db-bba3-49c4-a276-079d7e9b7c75",
@@ -9051,7 +9269,7 @@
       "min": 138000,
       "max": 218000
     },
-    "median": 154000,
+    "median": 153000,
     "medianBasis": "level",
     "vsMedian": 16
   },
@@ -9131,9 +9349,9 @@
       "min": 135000,
       "max": 180000
     },
-    "median": 102000,
+    "median": 103000,
     "medianBasis": "level",
-    "vsMedian": 54
+    "vsMedian": 53
   },
   {
     "dedupeKey": "job:b4fd4618-06aa-4e39-b5e4-18b55b1fc696",
@@ -9212,9 +9430,9 @@
       "min": 83200,
       "max": 124800
     },
-    "median": 106000,
+    "median": 108000,
     "medianBasis": "level",
-    "vsMedian": -2
+    "vsMedian": -4
   },
   {
     "dedupeKey": "job:11443e50-eae6-4209-b9a5-9bc5a188da43",
@@ -9265,192 +9483,6 @@
     "median": 203000,
     "medianBasis": "level",
     "vsMedian": -40
-  },
-  {
-    "dedupeKey": "job:1e793568-46fc-4dca-a7b4-f8517fd0429d",
-    "companyId": "company_7f10f78b0e70b7d8a5bef7944e100fa4",
-    "company": "Fractal Analytics",
-    "companyDomain": "fractal.ai",
-    "role": "Data Engineer with AI Solutioning Experience",
-    "applyUrl": "https://www.landed.jobs/jobs/1e793568-46fc-4dca-a7b4-f8517fd0429d?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3A1e793568-46fc-4dca-a7b4-f8517fd0429d",
-    "location": "New York City, NY +2",
-    "locations": [
-      "New York City, NY",
-      "North Carolina, NC",
-      "Ohio, OH"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "CI/CD",
-      "AWS",
-      "Google Cloud",
-      "Azure",
-      "SQL",
-      "Spark",
-      "containers",
-      "infrastructure as code",
-      "Databricks"
-    ],
-    "posted": "2026-12-11T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$1.5B valuation",
-      "Public"
-    ],
-    "country": "US",
-    "pay": {
-      "min": 130000,
-      "max": 150000,
-      "currency": "USD"
-    },
-    "payUsd": {
-      "min": 130000,
-      "max": 150000
-    },
-    "median": 203000,
-    "medianBasis": "level",
-    "vsMedian": -31
-  },
-  {
-    "dedupeKey": "job:38b97b90-ac22-4c0e-84b7-f2397c73ef8c",
-    "companyId": "company_7f10f78b0e70b7d8a5bef7944e100fa4",
-    "company": "Fractal Analytics",
-    "companyDomain": "fractal.ai",
-    "role": "Senior GenAI Engineer with MCP Experience",
-    "applyUrl": "https://www.landed.jobs/jobs/38b97b90-ac22-4c0e-84b7-f2397c73ef8c?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3A38b97b90-ac22-4c0e-84b7-f2397c73ef8c",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "New York City, NY",
-      "California, CA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "Redis",
-      "Azure",
-      "Kubernetes",
-      "Docker",
-      "GitHub Actions"
-    ],
-    "posted": "2026-12-11T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$1.5B valuation",
-      "Public"
-    ],
-    "country": "US",
-    "pay": {
-      "min": 140000,
-      "max": 160000,
-      "currency": "USD"
-    },
-    "payUsd": {
-      "min": 140000,
-      "max": 160000
-    },
-    "median": 203000,
-    "medianBasis": "level",
-    "vsMedian": -26
-  },
-  {
-    "dedupeKey": "job:4871c482-232a-4486-8693-e42a70d1ee3e",
-    "companyId": "company_7f10f78b0e70b7d8a5bef7944e100fa4",
-    "company": "Fractal Analytics",
-    "companyDomain": "fractal.ai",
-    "role": "Data Engineer with AI Solutioning Experience",
-    "applyUrl": "https://www.landed.jobs/jobs/4871c482-232a-4486-8693-e42a70d1ee3e?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3A4871c482-232a-4486-8693-e42a70d1ee3e",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "CI/CD",
-      "AWS",
-      "Google Cloud",
-      "Azure",
-      "SQL",
-      "Spark",
-      "containers",
-      "infrastructure as code",
-      "Databricks"
-    ],
-    "posted": "2026-12-11T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$1.5B valuation",
-      "Public"
-    ],
-    "country": "US",
-    "pay": {
-      "min": 150000,
-      "max": 180000,
-      "currency": "USD"
-    },
-    "payUsd": {
-      "min": 150000,
-      "max": 180000
-    },
-    "median": 203000,
-    "medianBasis": "level",
-    "vsMedian": -19
-  },
-  {
-    "dedupeKey": "job:5fead79c-51ce-4500-92c8-35e59bb88fa5",
-    "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
-    "company": "Cisco",
-    "companyDomain": "cisco.com",
-    "role": "AI Data Scientist Technical Leader (Hybrid)",
-    "applyUrl": "https://www.landed.jobs/jobs/5fead79c-51ce-4500-92c8-35e59bb88fa5?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3A5fead79c-51ce-4500-92c8-35e59bb88fa5",
-    "location": "San Jose, CA",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "staff",
-    "skills": [
-      "machine learning",
-      "AI agent technologies",
-      "predictive modeling",
-      "classification",
-      "regression",
-      "anomaly detection",
-      "time-series forecasting",
-      "AI agent frameworks",
-      "matplotlib",
-      "seaborn",
-      "Tableau",
-      "Power BI"
-    ],
-    "posted": "2026-12-11T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ],
-    "country": "US",
-    "pay": {
-      "min": 166300,
-      "max": 307800,
-      "currency": "USD"
-    },
-    "payUsd": {
-      "min": 166300,
-      "max": 307800
-    },
-    "median": 245000,
-    "medianBasis": "level",
-    "vsMedian": -3
   },
   {
     "dedupeKey": "job:7dd83ef8-0f11-4029-82f0-6ebf85754b3e",
@@ -9531,9 +9563,9 @@
       "min": 129000,
       "max": 205000
     },
-    "median": 174000,
+    "median": 173000,
     "medianBasis": "level",
-    "vsMedian": -4
+    "vsMedian": -3
   },
   {
     "dedupeKey": "job:cadd9ed7-2b18-4d94-a29a-4901961293c1",
@@ -9613,7 +9645,7 @@
       "min": 122110,
       "max": 147970
     },
-    "median": 183000,
+    "median": 182000,
     "medianBasis": "level",
     "vsMedian": -26
   },
@@ -9734,9 +9766,9 @@
       "min": 114000,
       "max": 149500
     },
-    "median": 102000,
+    "median": 103000,
     "medianBasis": "level",
-    "vsMedian": 29
+    "vsMedian": 28
   },
   {
     "dedupeKey": "job:833279b5-ea7a-42ee-84af-df8bf59119d6",
@@ -9770,9 +9802,9 @@
       "min": 114400,
       "max": 149500
     },
-    "median": 102000,
+    "median": 103000,
     "medianBasis": "level",
-    "vsMedian": 29
+    "vsMedian": 28
   },
   {
     "dedupeKey": "job:722b896e-944c-4891-b16e-76e7add32e14",
@@ -9852,9 +9884,9 @@
       "min": 200000,
       "max": 350000
     },
-    "median": 183000,
+    "median": 182000,
     "medianBasis": "level",
-    "vsMedian": 50
+    "vsMedian": 51
   },
   {
     "dedupeKey": "job:094ec4c3-4a4a-495c-9c20-e77d6c4691a0",
@@ -9887,9 +9919,9 @@
       "min": 85000,
       "max": 110000
     },
-    "median": 154000,
+    "median": 153000,
     "medianBasis": "level",
-    "vsMedian": -37
+    "vsMedian": -36
   },
   {
     "dedupeKey": "job:173d78ec-9c12-4618-a3f8-e555f8bcc17e",
@@ -9926,9 +9958,9 @@
       "min": 41600,
       "max": 62400
     },
-    "median": 106000,
+    "median": 108000,
     "medianBasis": "level",
-    "vsMedian": -51
+    "vsMedian": -52
   },
   {
     "dedupeKey": "job:b08af6de-5b4d-4bcd-a7f4-604c1c908d66",
@@ -10011,9 +10043,9 @@
       "min": 187075,
       "max": 199400
     },
-    "median": 174000,
+    "median": 173000,
     "medianBasis": "level",
-    "vsMedian": 11
+    "vsMedian": 12
   },
   {
     "dedupeKey": "job:86a9caad-3868-42e7-b12d-3e125391aaef",
@@ -10088,7 +10120,7 @@
       "min": 147000,
       "max": 197000
     },
-    "median": 154000,
+    "median": 153000,
     "medianBasis": "level",
     "vsMedian": 12
   },
@@ -10330,7 +10362,7 @@
       "min": 133000,
       "max": 235000
     },
-    "median": 174000,
+    "median": 173000,
     "medianBasis": "level",
     "vsMedian": 6
   },
@@ -10524,9 +10556,9 @@
       "min": 103200,
       "max": 189200
     },
-    "median": 174000,
+    "median": 173000,
     "medianBasis": "level",
-    "vsMedian": -16
+    "vsMedian": -15
   },
   {
     "dedupeKey": "job:111a8860-96dc-4535-b48b-caf6f34374cf",
@@ -10567,9 +10599,9 @@
       "min": 103200,
       "max": 189200
     },
-    "median": 174000,
+    "median": 173000,
     "medianBasis": "level",
-    "vsMedian": -16
+    "vsMedian": -15
   },
   {
     "dedupeKey": "job:a5140c02-8a6f-42dd-9d7e-395cbe4ba3bb",
@@ -10605,9 +10637,9 @@
       "min": 114000,
       "max": 182000
     },
-    "median": 102000,
+    "median": 103000,
     "medianBasis": "level",
-    "vsMedian": 45
+    "vsMedian": 44
   },
   {
     "dedupeKey": "job:e163a671-7921-4b3e-b75e-5cdd9475e4ed",
@@ -10644,9 +10676,188 @@
       "min": 129000,
       "max": 205000
     },
-    "median": 154000,
+    "median": 153000,
     "medianBasis": "level",
-    "vsMedian": 8
+    "vsMedian": 9
+  },
+  {
+    "dedupeKey": "job:c07b8f68-4a05-46bb-8fba-78b057b71c32",
+    "companyId": "company_73dbf2144f935b2d6f59bafdaef84954",
+    "company": "G2",
+    "companyDomain": "g2.com",
+    "role": "Director of AI/ML Platform",
+    "applyUrl": "https://www.landed.jobs/jobs/c07b8f68-4a05-46bb-8fba-78b057b71c32?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3Ac07b8f68-4a05-46bb-8fba-78b057b71c32",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "ai_machine_learning",
+    "level": "director",
+    "skills": [
+      "large language models",
+      "fine-tuning",
+      "distributed training"
+    ],
+    "posted": "2026-12-07T21:56:56.607Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$1.1B valuation",
+      "Series D"
+    ],
+    "country": "US",
+    "pay": {
+      "min": 250000,
+      "max": 270000,
+      "currency": "USD"
+    },
+    "payUsd": {
+      "min": 250000,
+      "max": 270000
+    },
+    "median": 275000,
+    "medianBasis": "level",
+    "vsMedian": -5
+  },
+  {
+    "dedupeKey": "job:4ed2d232-ecc3-47b1-bc5b-886d063e12c9",
+    "companyId": "company_d73cfaff2ce386159cc40d515c5210e3",
+    "company": "Nimbus Therapeutics",
+    "companyDomain": "nimbustx.com",
+    "role": "Senior Scientist / Associate Director, Translational Medicine",
+    "applyUrl": "https://www.landed.jobs/jobs/4ed2d232-ecc3-47b1-bc5b-886d063e12c9?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3A4ed2d232-ecc3-47b1-bc5b-886d063e12c9",
+    "location": "Boston, MA",
+    "locations": [
+      "Boston, MA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "director",
+    "skills": [],
+    "posted": "2026-12-28T02:10:24.000Z",
+    "companyTier": "U",
+    "companyBadges": [],
+    "country": "US",
+    "pay": {
+      "min": 150000,
+      "max": 230000,
+      "currency": "USD"
+    },
+    "payUsd": {
+      "min": 150000,
+      "max": 230000
+    },
+    "median": 233000,
+    "medianBasis": "level",
+    "vsMedian": -18
+  },
+  {
+    "dedupeKey": "job:f0e718ac-e96d-4b70-a271-304508f641d1",
+    "companyId": "company_5b09b4a1f31d4ffcb916cade1dcdbc14",
+    "company": "Prolific Machines",
+    "companyDomain": "prolific-machines.com",
+    "role": "Senior Bioprocess Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/f0e718ac-e96d-4b70-a271-304508f641d1?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3Af0e718ac-e96d-4b70-a271-304508f641d1",
+    "location": "Emeryville, CA",
+    "locations": [
+      "Emeryville, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-27T20:16:30.204Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Series B"
+    ],
+    "country": "US",
+    "pay": {
+      "min": 135000,
+      "max": 175000,
+      "currency": "USD"
+    },
+    "payUsd": {
+      "min": 135000,
+      "max": 175000
+    },
+    "median": 153000,
+    "medianBasis": "level",
+    "vsMedian": 1
+  },
+  {
+    "dedupeKey": "job:eabecf45-f101-4770-8979-4ad35eb24456",
+    "companyId": "company_773fa4d211ddca8b07ea5462acc1af1f",
+    "company": "Panther Life Sciences",
+    "companyDomain": "pantherls.com",
+    "role": "Formulation Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/eabecf45-f101-4770-8979-4ad35eb24456?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3Aeabecf45-f101-4770-8979-4ad35eb24456",
+    "location": "Pittsburgh, PA",
+    "locations": [
+      "Pittsburgh, PA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "",
+    "skills": [],
+    "posted": "2026-12-27T04:49:18.040Z",
+    "companyTier": "U",
+    "companyBadges": [],
+    "country": "US",
+    "pay": {
+      "min": 100000,
+      "max": 140000,
+      "currency": "USD"
+    },
+    "payUsd": {
+      "min": 100000,
+      "max": 140000
+    },
+    "median": 148000,
+    "medianBasis": "role",
+    "vsMedian": -19
+  },
+  {
+    "dedupeKey": "job:be1a7366-e2bc-4621-b5cd-51233dd9c655",
+    "companyId": "company_ca540b7ff73e2a828d7e55151e7400a0",
+    "company": "Praxis Engineering",
+    "companyDomain": "praxiseng.com",
+    "role": "Data Scientist Journeyman",
+    "applyUrl": "https://www.landed.jobs/jobs/be1a7366-e2bc-4621-b5cd-51233dd9c655?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3Abe1a7366-e2bc-4621-b5cd-51233dd9c655",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "TensorFlow",
+      "CI/CD"
+    ],
+    "posted": "2026-12-25T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": [],
+    "country": "US",
+    "pay": {
+      "min": 99923,
+      "max": 133400,
+      "currency": "USD"
+    },
+    "payUsd": {
+      "min": 99923,
+      "max": 133400
+    },
+    "median": 203000,
+    "medianBasis": "level",
+    "vsMedian": -43
   },
   {
     "dedupeKey": "job:70d118e6-fe87-4db9-b653-e01748e90b69",
@@ -10679,9 +10890,9 @@
       "min": 190000,
       "max": 300000
     },
-    "median": 174000,
+    "median": 173000,
     "medianBasis": "level",
-    "vsMedian": 41
+    "vsMedian": 42
   },
   {
     "dedupeKey": "job:428154bf-2395-47af-b64c-c45ba31a7d4e",
@@ -10712,9 +10923,9 @@
       "min": 57200,
       "max": 74880
     },
-    "median": 102000,
+    "median": 103000,
     "medianBasis": "level",
-    "vsMedian": -35
+    "vsMedian": -36
   },
   {
     "dedupeKey": "job:91274ba7-d7b3-4b52-bd9b-378854c743b5",
@@ -10778,9 +10989,9 @@
       "min": 170000,
       "max": 190000
     },
-    "median": 183000,
+    "median": 182000,
     "medianBasis": "level",
-    "vsMedian": -2
+    "vsMedian": -1
   },
   {
     "dedupeKey": "job:3819bb70-eb33-45f3-9276-901bed6f8d0e",
@@ -10947,9 +11158,9 @@
       "min": 164000,
       "max": 205000
     },
-    "median": 154000,
+    "median": 153000,
     "medianBasis": "level",
-    "vsMedian": 20
+    "vsMedian": 21
   },
   {
     "dedupeKey": "job:9350dbf8-a964-43f4-bcd6-4238c06673e0",
@@ -10987,6 +11198,80 @@
     "vsMedian": -10
   },
   {
+    "dedupeKey": "job:2d237c47-cc01-40eb-920c-0cfd6cb2802e",
+    "companyId": "company_c1c7251f419471e0ddca44550ca7b4f3",
+    "company": "Genentech",
+    "companyDomain": "gene.com",
+    "role": "2027 Summer Intern - Functional Genomics (Automation)",
+    "applyUrl": "https://www.landed.jobs/jobs/2d237c47-cc01-40eb-920c-0cfd6cb2802e?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3A2d237c47-cc01-40eb-920c-0cfd6cb2802e",
+    "location": "South San Francisco, CA",
+    "locations": [
+      "South San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "intern",
+    "skills": [
+      "computer vision",
+      "Python",
+      "LLM"
+    ],
+    "posted": "2026-12-24T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": [],
+    "country": "US",
+    "pay": {
+      "min": 97760,
+      "max": 108160,
+      "currency": "USD"
+    },
+    "payUsd": {
+      "min": 97760,
+      "max": 108160
+    },
+    "median": 108000,
+    "medianBasis": "level",
+    "vsMedian": -5
+  },
+  {
+    "dedupeKey": "job:37b414b5-56a4-4e8f-b8d7-7e1d29687830",
+    "companyId": "company_f639b32d415748eb55e46cee653acd2d",
+    "company": "The Aerospace Corporation",
+    "companyDomain": "aerospace.org",
+    "role": "2027 Space Photovoltaics Engineering Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/37b414b5-56a4-4e8f-b8d7-7e1d29687830?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3A37b414b5-56a4-4e8f-b8d7-7e1d29687830",
+    "location": "El Segundo, CA",
+    "locations": [
+      "El Segundo, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "entry",
+    "skills": [
+      "Python",
+      "PostgreSQL",
+      "MongoDB"
+    ],
+    "posted": "2026-12-24T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": [],
+    "country": "US",
+    "pay": {
+      "min": 117000,
+      "max": 175400,
+      "currency": "USD"
+    },
+    "payUsd": {
+      "min": 117000,
+      "max": 175400
+    },
+    "median": 80000,
+    "medianBasis": "level",
+    "vsMedian": 83
+  },
+  {
     "dedupeKey": "job:60f74004-faaf-45bc-a919-2b613d215e3a",
     "companyId": "company_de1cb64a16206ca666de254721d2589b",
     "company": "Visionist",
@@ -11018,9 +11303,9 @@
       "min": 115000,
       "max": 185000
     },
-    "median": 174000,
+    "median": 173000,
     "medianBasis": "level",
-    "vsMedian": -14
+    "vsMedian": -13
   },
   {
     "dedupeKey": "job:95fa1ab3-dbec-43f0-b0db-e599ac462abf",
@@ -11051,9 +11336,117 @@
       "min": 146600,
       "max": 184600
     },
-    "median": 154000,
+    "median": 153000,
     "medianBasis": "level",
     "vsMedian": 8
+  },
+  {
+    "dedupeKey": "job:9d36eae8-a226-4c57-a669-5bcff4938e6e",
+    "companyId": "company_ca540b7ff73e2a828d7e55151e7400a0",
+    "company": "Praxis Engineering",
+    "companyDomain": "praxiseng.com",
+    "role": "Bioinformatics Lead",
+    "applyUrl": "https://www.landed.jobs/jobs/9d36eae8-a226-4c57-a669-5bcff4938e6e?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3A9d36eae8-a226-4c57-a669-5bcff4938e6e",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "staff",
+    "skills": [
+      "Python",
+      "Java"
+    ],
+    "posted": "2026-12-24T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": [],
+    "country": "US",
+    "pay": {
+      "min": 106250,
+      "max": 143750,
+      "currency": "USD"
+    },
+    "payUsd": {
+      "min": 106250,
+      "max": 143750
+    },
+    "median": 189000,
+    "medianBasis": "level",
+    "vsMedian": -34
+  },
+  {
+    "dedupeKey": "job:ad2df94a-412a-4180-a6a7-96e81270db18",
+    "companyId": "company_c1c7251f419471e0ddca44550ca7b4f3",
+    "company": "Genentech",
+    "companyDomain": "gene.com",
+    "role": "2027 Summer Intern - Translational Pharmacokinetics & Pharmacodynamics (tPKPD) - Development Sciences",
+    "applyUrl": "https://www.landed.jobs/jobs/ad2df94a-412a-4180-a6a7-96e81270db18?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3Aad2df94a-412a-4180-a6a7-96e81270db18",
+    "location": "South San Francisco, CA",
+    "locations": [
+      "South San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "intern",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-12-24T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": [],
+    "country": "US",
+    "pay": {
+      "min": 85280,
+      "max": 108160,
+      "currency": "USD"
+    },
+    "payUsd": {
+      "min": 85280,
+      "max": 108160
+    },
+    "median": 83000,
+    "medianBasis": "level",
+    "vsMedian": 17
+  },
+  {
+    "dedupeKey": "job:d806fdc7-9519-4f64-8d7c-c3639c38ac06",
+    "companyId": "company_f639b32d415748eb55e46cee653acd2d",
+    "company": "The Aerospace Corporation",
+    "companyDomain": "aerospace.org",
+    "role": "Space Photovoltaics Engineering Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/d806fdc7-9519-4f64-8d7c-c3639c38ac06?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3Ad806fdc7-9519-4f64-8d7c-c3639c38ac06",
+    "location": "El Segundo, CA",
+    "locations": [
+      "El Segundo, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "PostgreSQL",
+      "MongoDB"
+    ],
+    "posted": "2026-12-24T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": [],
+    "country": "US",
+    "pay": {
+      "min": 117000,
+      "max": 175400,
+      "currency": "USD"
+    },
+    "payUsd": {
+      "min": 117000,
+      "max": 175400
+    },
+    "median": 153000,
+    "medianBasis": "level",
+    "vsMedian": -4
   },
   {
     "dedupeKey": "job:e5b27ec2-fa3f-4b7a-a5d1-808c7e4c9430",
@@ -11092,9 +11485,42 @@
       "min": 41600,
       "max": 56160
     },
-    "median": 84000,
+    "median": 83000,
     "medianBasis": "level",
-    "vsMedian": -42
+    "vsMedian": -41
+  },
+  {
+    "dedupeKey": "job:f5fb6931-3fa8-409f-a454-104ebf963e44",
+    "companyId": "company_ca540b7ff73e2a828d7e55151e7400a0",
+    "company": "Praxis Engineering",
+    "companyDomain": "praxiseng.com",
+    "role": "Research Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/f5fb6931-3fa8-409f-a454-104ebf963e44?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3Af5fb6931-3fa8-409f-a454-104ebf963e44",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "staff",
+    "skills": [],
+    "posted": "2026-12-24T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": [],
+    "country": "US",
+    "pay": {
+      "min": 106250,
+      "max": 143750,
+      "currency": "USD"
+    },
+    "payUsd": {
+      "min": 106250,
+      "max": 143750
+    },
+    "median": 189000,
+    "medianBasis": "level",
+    "vsMedian": -34
   },
   {
     "dedupeKey": "job:f74c939f-b31b-4385-9e59-a02ebee8443e",
@@ -11125,9 +11551,9 @@
       "min": 154900,
       "max": 182200
     },
-    "median": 183000,
+    "median": 182000,
     "medianBasis": "level",
-    "vsMedian": -8
+    "vsMedian": -7
   },
   {
     "dedupeKey": "job:fbabc584-674b-4421-a36e-b845dd6612cc",
@@ -11274,9 +11700,9 @@
       "min": 194887,
       "max": 208000
     },
-    "median": 183000,
+    "median": 182000,
     "medianBasis": "level",
-    "vsMedian": 10
+    "vsMedian": 11
   },
   {
     "dedupeKey": "job:154c27bb-65be-4970-b344-35d782a98e54",
@@ -11317,441 +11743,5 @@
     "median": 148000,
     "medianBasis": "role",
     "vsMedian": 42
-  },
-  {
-    "dedupeKey": "job:48ecbad2-e138-4d95-9f0a-fc24790f5565",
-    "companyId": "company_3ef489f009764c181bcdbaf2d6cbffdd",
-    "company": "Asimov",
-    "companyDomain": "asimov.com",
-    "role": "Senior Scientist, Viral Vector Process Development",
-    "applyUrl": "https://www.landed.jobs/jobs/48ecbad2-e138-4d95-9f0a-fc24790f5565?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3A48ecbad2-e138-4d95-9f0a-fc24790f5565",
-    "location": "Boston, MA",
-    "locations": [
-      "Boston, MA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-23T22:06:56.056Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series B"
-    ],
-    "country": "US",
-    "pay": {
-      "min": 145000,
-      "max": 165000,
-      "currency": "USD"
-    },
-    "payUsd": {
-      "min": 145000,
-      "max": 165000
-    },
-    "median": 154000,
-    "medianBasis": "level",
-    "vsMedian": 1
-  },
-  {
-    "dedupeKey": "job:4f1446c5-c5c0-4f7b-ba5c-f8f61b4551f7",
-    "companyId": "company_474cbf17eb819d26ba215c7a096d5921",
-    "company": "Shiftsmart",
-    "companyDomain": "shiftsmart.com",
-    "role": "Senior / Staff Machine Learning Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/4f1446c5-c5c0-4f7b-ba5c-f8f61b4551f7?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3A4f1446c5-c5c0-4f7b-ba5c-f8f61b4551f7",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "SQL"
-    ],
-    "posted": "2026-12-23T21:21:43.653Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series B"
-    ],
-    "country": "US",
-    "pay": {
-      "min": 170000,
-      "max": 220000,
-      "currency": "USD"
-    },
-    "payUsd": {
-      "min": 170000,
-      "max": 220000
-    },
-    "median": 203000,
-    "medianBasis": "level",
-    "vsMedian": -4
-  },
-  {
-    "dedupeKey": "job:8b334d23-1b0c-4bc1-bcf8-d205686a4f3b",
-    "companyId": "company_474cbf17eb819d26ba215c7a096d5921",
-    "company": "Shiftsmart",
-    "companyDomain": "shiftsmart.com",
-    "role": "Senior / Staff Machine Learning Engineer, Computer Vision",
-    "applyUrl": "https://www.landed.jobs/jobs/8b334d23-1b0c-4bc1-bcf8-d205686a4f3b?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3A8b334d23-1b0c-4bc1-bcf8-d205686a4f3b",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "SQL",
-      "Computer Vision"
-    ],
-    "posted": "2026-12-23T21:20:25.978Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series B"
-    ],
-    "country": "US",
-    "pay": {
-      "min": 170000,
-      "max": 220000,
-      "currency": "USD"
-    },
-    "payUsd": {
-      "min": 170000,
-      "max": 220000
-    },
-    "median": 203000,
-    "medianBasis": "level",
-    "vsMedian": -4
-  },
-  {
-    "dedupeKey": "job:5639121c-3d6e-4508-a994-3196afd34f7d",
-    "companyId": "company_481d1ff3534997175d2c4c90b73aef79",
-    "company": "Amneal Pharmaceuticals",
-    "companyDomain": "amneal.com",
-    "role": "Scientist, Analytical Chemistry",
-    "applyUrl": "https://www.landed.jobs/jobs/5639121c-3d6e-4508-a994-3196afd34f7d?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3A5639121c-3d6e-4508-a994-3196afd34f7d",
-    "location": "US",
-    "locations": [
-      "US"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-12-23T21:15:38.000Z",
-    "companyTier": "U",
-    "companyBadges": [],
-    "country": "US",
-    "pay": {
-      "min": 83000,
-      "max": 90000,
-      "currency": "USD"
-    },
-    "payUsd": {
-      "min": 83000,
-      "max": 90000
-    },
-    "median": 102000,
-    "medianBasis": "level",
-    "vsMedian": -15
-  },
-  {
-    "dedupeKey": "job:03f89502-471e-4c21-9b35-bf4653e17558",
-    "companyId": "company_246ca28595b48aca629e9c586f71e224",
-    "company": "Kura Oncology",
-    "companyDomain": "kuraoncology.com",
-    "role": "Senior Director, Precision Medicine",
-    "applyUrl": "https://www.landed.jobs/jobs/03f89502-471e-4c21-9b35-bf4653e17558?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3A03f89502-471e-4c21-9b35-bf4653e17558",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "San Diego, CA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "research_science",
-    "level": "director",
-    "skills": [],
-    "posted": "2026-12-23T21:14:18.000Z",
-    "companyTier": "U",
-    "companyBadges": [],
-    "country": "US",
-    "pay": {
-      "min": 271000,
-      "max": 305000,
-      "currency": "USD"
-    },
-    "payUsd": {
-      "min": 271000,
-      "max": 305000
-    },
-    "median": 233000,
-    "medianBasis": "level",
-    "vsMedian": 24
-  },
-  {
-    "dedupeKey": "job:791391ed-ff46-4ee5-ae16-ed7b1dfbb024",
-    "companyId": "company_820203759fc88b0c4c020b67ddf608d2",
-    "company": "Manifold Bio",
-    "companyDomain": "manifold.bio",
-    "role": "Senior Scientist, Target Engineering",
-    "applyUrl": "https://www.landed.jobs/jobs/791391ed-ff46-4ee5-ae16-ed7b1dfbb024?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3A791391ed-ff46-4ee5-ae16-ed7b1dfbb024",
-    "location": "Boston, MA",
-    "locations": [
-      "Boston, MA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-23T20:44:37.000Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series A"
-    ],
-    "country": "US",
-    "pay": {
-      "min": 145000,
-      "max": 165000,
-      "currency": "USD"
-    },
-    "payUsd": {
-      "min": 145000,
-      "max": 165000
-    },
-    "median": 154000,
-    "medianBasis": "level",
-    "vsMedian": 1
-  },
-  {
-    "dedupeKey": "job:8a05de87-0293-4b19-bf2a-85725ecc8efd",
-    "companyId": "company_4caf88c0bc161c6882eff2d0a717bce2",
-    "company": "Doctronic",
-    "companyDomain": "doctronic.ai",
-    "role": "Staff Research Scientist, Evaluation & Benchmarks",
-    "applyUrl": "https://www.landed.jobs/jobs/8a05de87-0293-4b19-bf2a-85725ecc8efd?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3A8a05de87-0293-4b19-bf2a-85725ecc8efd",
-    "location": "New York City, NY · San Francisco, CA",
-    "locations": [
-      "New York City, NY",
-      "San Francisco, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "research_science",
-    "level": "staff",
-    "skills": [
-      "LLM"
-    ],
-    "posted": "2026-12-23T20:32:34.125Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series B"
-    ],
-    "country": "US",
-    "pay": {
-      "min": 250000,
-      "max": 350000,
-      "currency": "USD"
-    },
-    "payUsd": {
-      "min": 250000,
-      "max": 350000
-    },
-    "median": 189000,
-    "medianBasis": "level",
-    "vsMedian": 59
-  },
-  {
-    "dedupeKey": "job:f56d7466-3045-4d65-8a2d-68f0532cdd58",
-    "companyId": "company_4caf88c0bc161c6882eff2d0a717bce2",
-    "company": "Doctronic",
-    "companyDomain": "doctronic.ai",
-    "role": "Research Engineer, Post-Training",
-    "applyUrl": "https://www.landed.jobs/jobs/f56d7466-3045-4d65-8a2d-68f0532cdd58?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3Af56d7466-3045-4d65-8a2d-68f0532cdd58",
-    "location": "New York City, NY · San Francisco, CA",
-    "locations": [
-      "New York City, NY",
-      "San Francisco, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "mid",
-    "skills": [
-      "LLM",
-      "vLLM"
-    ],
-    "posted": "2026-12-23T20:31:20.954Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series B"
-    ],
-    "country": "US",
-    "pay": {
-      "min": 200000,
-      "max": 300000,
-      "currency": "USD"
-    },
-    "payUsd": {
-      "min": 200000,
-      "max": 300000
-    },
-    "median": 174000,
-    "medianBasis": "level",
-    "vsMedian": 44
-  },
-  {
-    "dedupeKey": "job:c8180532-ca50-4fb8-aedd-f3ea436f0614",
-    "companyId": "company_4caf88c0bc161c6882eff2d0a717bce2",
-    "company": "Doctronic",
-    "companyDomain": "doctronic.ai",
-    "role": "Senior Research Scientist, Evaluation & Benchmarks",
-    "applyUrl": "https://www.landed.jobs/jobs/c8180532-ca50-4fb8-aedd-f3ea436f0614?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3Ac8180532-ca50-4fb8-aedd-f3ea436f0614",
-    "location": "New York City, NY · San Francisco, CA",
-    "locations": [
-      "New York City, NY",
-      "San Francisco, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "research_science",
-    "level": "senior",
-    "skills": [
-      "LLM"
-    ],
-    "posted": "2026-12-23T20:24:32.742Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series B"
-    ],
-    "country": "US",
-    "pay": {
-      "min": 200000,
-      "max": 300000,
-      "currency": "USD"
-    },
-    "payUsd": {
-      "min": 200000,
-      "max": 300000
-    },
-    "median": 154000,
-    "medianBasis": "level",
-    "vsMedian": 62
-  },
-  {
-    "dedupeKey": "job:345dd94d-4984-41bf-8246-327d2b082e9a",
-    "companyId": "company_1167922a04e75aa909922e144fc1db36",
-    "company": "Iambic",
-    "companyDomain": "iambic.ai",
-    "role": "Machine Learning Scientist II / Sr. Machine Learning Scientist - Clinical Prediction",
-    "applyUrl": "https://www.landed.jobs/jobs/345dd94d-4984-41bf-8246-327d2b082e9a?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3A345dd94d-4984-41bf-8246-327d2b082e9a",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US",
-      "Boston, MA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "fine-tuning",
-      "Python",
-      "model deployment"
-    ],
-    "posted": "2026-12-23T20:20:18.716Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series B"
-    ],
-    "country": "US",
-    "pay": {
-      "min": 168000,
-      "max": 235000,
-      "currency": "USD"
-    },
-    "payUsd": {
-      "min": 168000,
-      "max": 235000
-    },
-    "median": 203000,
-    "medianBasis": "level",
-    "vsMedian": -1
-  },
-  {
-    "dedupeKey": "job:7c9829a0-ea1d-4319-a405-0cc0f30b34a8",
-    "companyId": "company_5caad237a54e098c0edad957ce94fc7c",
-    "company": "LLNL",
-    "companyDomain": "llnl.gov",
-    "role": "Group Leader - Micro and Nano Technology Section",
-    "applyUrl": "https://www.landed.jobs/jobs/7c9829a0-ea1d-4319-a405-0cc0f30b34a8?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3A7c9829a0-ea1d-4319-a405-0cc0f30b34a8",
-    "location": "Livermore, CA",
-    "locations": [
-      "Livermore, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "research_science",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-23T20:17:35.303Z",
-    "companyTier": "U",
-    "companyBadges": [],
-    "country": "US",
-    "pay": {
-      "min": 189660,
-      "max": 288396,
-      "currency": "USD"
-    },
-    "payUsd": {
-      "min": 189660,
-      "max": 288396
-    },
-    "median": 154000,
-    "medianBasis": "level",
-    "vsMedian": 55
-  },
-  {
-    "dedupeKey": "job:1a7061a6-b3f7-49b1-ade5-b1e23782e69c",
-    "companyId": "company_5cbdb710021c09fee5a5b4fa09e71862",
-    "company": "A Place for Mom",
-    "companyDomain": "aplaceformom.com",
-    "role": "Manager, Corporate AI Transformation",
-    "applyUrl": "https://www.landed.jobs/jobs/1a7061a6-b3f7-49b1-ade5-b1e23782e69c?utm_source=github&utm_medium=referral&utm_campaign=github-ai-salaries&utm_content=job%3A1a7061a6-b3f7-49b1-ade5-b1e23782e69c",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "mid",
-    "skills": [
-      "LLMs"
-    ],
-    "posted": "2026-12-23T20:00:54.057Z",
-    "companyTier": "C",
-    "companyBadges": [],
-    "country": "US",
-    "pay": {
-      "min": 120000,
-      "max": 150000,
-      "currency": "USD"
-    },
-    "payUsd": {
-      "min": 120000,
-      "max": 150000
-    },
-    "median": 174000,
-    "medianBasis": "level",
-    "vsMedian": -22
   }
 ]
